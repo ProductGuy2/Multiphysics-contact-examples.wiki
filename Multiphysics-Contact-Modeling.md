@@ -1,1 +1,1 @@
-s
+![Multiphysics contact gasket bolts](https://user-images.githubusercontent.com/130690758/232110981-1237fcf9-a71b-435b-b71d-9e8682ef20ec.png)
